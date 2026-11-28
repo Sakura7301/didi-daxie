@@ -1,0 +1,16 @@
+title: 滴滴打邪 · 华人民间法术开源共享库
+description: 民间法术开源共享库，原文照录，免费公开。
+theme: jekyll-theme-primer
+lang: zh-CN
+show_downloads: false
+markdown: kramdown
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-titles-from-headings
+relative_links:
+  enabled: true
+titles_from_headings:
+  enabled: true
+  strip_title: true
+  collections: false
