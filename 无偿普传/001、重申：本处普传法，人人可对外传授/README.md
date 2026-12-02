@@ -38,7 +38,7 @@
 
 
 
-![](图片/cspt-02.png)
+<img src="图片/cspt-02.png" width="640">
 
 
 

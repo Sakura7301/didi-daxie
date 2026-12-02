@@ -22,7 +22,7 @@
 
 
 
-![](图片/ssnx-02.jpeg)
+<img src="图片/ssnx-02.jpeg" width="640">
 
 
 
@@ -94,7 +94,7 @@
 
 
 
-![](图片/ssnx-03.png)
+<img src="图片/ssnx-03.png" width="640">
 
 
 

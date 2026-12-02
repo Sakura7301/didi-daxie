@@ -96,7 +96,7 @@
 
 <strong>六十甲子雨晴占速查表：</strong>
 
-![](图片/ljz-01.png)
+<img src="图片/ljz-01.png" width="640">
 
 ### 4、少数久雨特例
 

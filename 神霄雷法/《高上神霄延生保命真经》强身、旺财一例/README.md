@@ -18,7 +18,7 @@
 
 
 
-![](图片/sxlf-004-02.jpeg)
+<img src="图片/sxlf-004-02.jpeg" width="640">
 
 
 

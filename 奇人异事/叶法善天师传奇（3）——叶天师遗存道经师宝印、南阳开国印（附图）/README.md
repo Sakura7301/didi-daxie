@@ -8,7 +8,7 @@
 
 
 
-![](图片/qr-018-01.jpeg)
+<img src="图片/qr-018-01.jpeg" width="640">
 
 
 

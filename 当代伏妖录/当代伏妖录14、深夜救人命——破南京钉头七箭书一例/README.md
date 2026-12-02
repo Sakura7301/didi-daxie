@@ -27,7 +27,7 @@
 
 
 
-![](图片/fy-004-01.jpeg)
+<img src="图片/fy-004-01.jpeg" height="520">
 
 
 

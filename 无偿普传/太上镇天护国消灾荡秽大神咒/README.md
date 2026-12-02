@@ -53,7 +53,7 @@
 
 
 
-![](图片/tyzd-02.jpeg)
+<img src="图片/tyzd-02.jpeg" height="520">
 
 
 
@@ -74,7 +74,7 @@
 
 
 
-![](图片/tyzd-03.jpeg)
+<img src="图片/tyzd-03.jpeg" height="520">
 
 
 

@@ -48,7 +48,7 @@
 
 
 
-![](图片/mf-016-01.jpeg)
+<img src="图片/mf-016-01.jpeg" height="520">
 
 
 
@@ -61,7 +61,7 @@
 
 
 
-![](图片/mf-016-02.jpeg)
+<img src="图片/mf-016-02.jpeg" width="640">
 
 
 

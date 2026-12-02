@@ -10,7 +10,7 @@
 
 
 
-![](图片/jy-023-01.jpeg)
+<img src="图片/jy-023-01.jpeg" width="640">
 
 
 
@@ -22,13 +22,13 @@
 
 
 
-![](图片/jy-023-03.jpeg)
+<img src="图片/jy-023-03.jpeg" width="640">
 
 
 
 
 
-![](图片/jy-023-04.jpeg)
+<img src="图片/jy-023-04.jpeg" width="640">
 
 
 

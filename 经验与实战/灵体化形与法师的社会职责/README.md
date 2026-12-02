@@ -52,7 +52,7 @@
 
 
 
-![](图片/jy-050-03.jpeg)
+<img src="图片/jy-050-03.jpeg" width="640">
 
 
 
@@ -70,7 +70,7 @@
 
 
 
-![](图片/jy-050-04.jpeg)
+<img src="图片/jy-050-04.jpeg" height="520">
 
 
 
@@ -90,7 +90,7 @@
 
 
 
-![](图片/jy-050-05.jpeg)
+<img src="图片/jy-050-05.jpeg" width="640">
 
 
 

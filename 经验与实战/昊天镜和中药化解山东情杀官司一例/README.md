@@ -36,13 +36,13 @@ A活，则Y有余地。
 
 
 
-![](图片/jy-060-02.jpeg)
+<img src="图片/jy-060-02.jpeg" width="640">
 
 
 
 
 
-![](图片/jy-060-03.jpeg)
+<img src="图片/jy-060-03.jpeg" width="640">
 
 
 

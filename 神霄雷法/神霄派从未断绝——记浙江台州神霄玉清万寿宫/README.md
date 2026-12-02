@@ -12,7 +12,7 @@
 
 
 
-![](图片/sxlf-011-01.jpeg)
+<img src="图片/sxlf-011-01.jpeg" height="520">
 
 
 
@@ -36,7 +36,7 @@
 
 
 
-![](图片/sxlf-011-04.jpeg)
+<img src="图片/sxlf-011-04.jpeg" height="520">
 
 
 

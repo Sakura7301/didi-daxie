@@ -40,7 +40,7 @@
 
 
 
-![](图片/mf-008-01.jpeg)
+<img src="图片/mf-008-01.jpeg" height="520">
 
 
 
@@ -50,7 +50,7 @@
 
 
 
-![](图片/mf-008-02.jpeg)
+<img src="图片/mf-008-02.jpeg" width="640">
 
 
 
@@ -58,13 +58,13 @@
 
 
 
-![](图片/mf-008-03.jpeg)
+<img src="图片/mf-008-03.jpeg" width="640">
 
 
 
 
 
-![](图片/mf-008-04.jpeg)
+<img src="图片/mf-008-04.jpeg" height="520">
 
 
 
@@ -92,7 +92,7 @@
 
 
 
-![](图片/mf-008-05.jpeg)
+<img src="图片/mf-008-05.jpeg" height="520">
 
 
 
@@ -105,7 +105,7 @@
 
 
 
-![](图片/mf-008-06.jpeg)
+<img src="图片/mf-008-06.jpeg" height="520">
 
 
 

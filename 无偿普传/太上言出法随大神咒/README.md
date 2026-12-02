@@ -57,7 +57,7 @@
 
 
 
-![](图片/tyyc-02.jpeg)
+<img src="图片/tyyc-02.jpeg" height="520">
 
 
 
@@ -67,7 +67,7 @@
 
 
 
-![](图片/tyyc-03.jpeg)
+<img src="图片/tyyc-03.jpeg" height="520">
 
 
 

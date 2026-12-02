@@ -24,7 +24,7 @@
 
 
 
-![](图片/wf-04-02.jpeg)
+<img src="图片/wf-04-02.jpeg" height="520">
 
 
 
@@ -68,7 +68,7 @@
 
 
 
-![](图片/wf-04-08.jpeg)
+<img src="图片/wf-04-08.jpeg" width="640">
 
 
 
@@ -92,7 +92,7 @@
 
 
 
-![](图片/wf-04-11.jpeg)
+<img src="图片/wf-04-11.jpeg" height="520">
 
 
 

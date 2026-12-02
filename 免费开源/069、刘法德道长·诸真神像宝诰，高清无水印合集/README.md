@@ -13,7 +13,7 @@
 
 
 
-![](图片/mf-051-01.jpeg)
+<img src="图片/mf-051-01.jpeg" height="520">
 
 
 
@@ -25,7 +25,7 @@
 
 
 
-![](图片/mf-051-02.jpeg)
+<img src="图片/mf-051-02.jpeg" width="640">
 
 
 
@@ -42,19 +42,19 @@
 
 
 
-![](图片/mf-051-03.jpeg)
+<img src="图片/mf-051-03.jpeg" width="640">
 
 
 
 
 
-![](图片/mf-051-04.jpeg)
+<img src="图片/mf-051-04.jpeg" width="640">
 
 
 
 
 
-![](图片/mf-051-05.jpeg)
+<img src="图片/mf-051-05.jpeg" width="640">
 
 
 

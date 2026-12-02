@@ -8,7 +8,7 @@
 
 
 
-![](图片/jy-004-01.jpeg)
+<img src="图片/jy-004-01.jpeg" width="640">
 
 
 
@@ -50,13 +50,13 @@
 
 
 
-![](图片/jy-004-03.jpeg)
+<img src="图片/jy-004-03.jpeg" width="640">
 
 
 
 
 
-![](图片/jy-004-04.jpeg)
+<img src="图片/jy-004-04.jpeg" height="520">
 
 
 

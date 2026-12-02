@@ -8,7 +8,7 @@
 
 
 
-![](图片/qr-011-01.jpeg)
+<img src="图片/qr-011-01.jpeg" width="640">
 
 
 
@@ -62,7 +62,7 @@
 
 
 
-![](图片/qr-011-02.jpeg)
+<img src="图片/qr-011-02.jpeg" height="520">
 
 
 

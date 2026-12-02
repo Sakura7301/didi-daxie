@@ -6,7 +6,7 @@
 
 老铁们，此事大概率并非清微的人，佐证内容如图请看：
 
-![](图片/weizheng-01.png)
+<img src="图片/weizheng-01.png" width="640">
 
 ---
 
@@ -37,7 +37,7 @@
 
 
 
-![](图片/fy-023-03.jpeg)
+<img src="图片/fy-023-03.jpeg" width="640">
 
 
 

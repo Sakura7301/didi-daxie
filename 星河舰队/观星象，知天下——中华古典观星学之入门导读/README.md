@@ -41,7 +41,7 @@
 
 
 
-![](图片/ghxj-02.jpeg)
+<img src="图片/ghxj-02.jpeg" height="520">
 
 
 
@@ -133,7 +133,7 @@ ISBN：9787504661401
 
 
 
-![](图片/ghxj-06.jpeg)
+<img src="图片/ghxj-06.jpeg" height="520">
 
 
 
@@ -164,7 +164,7 @@ ISBN：9787504661401
 
 
 
-![](图片/ghxj-07.jpeg)
+<img src="图片/ghxj-07.jpeg" height="520">
 
 
 
@@ -172,4 +172,4 @@ ISBN：9787504661401
 
 
 
-![](图片/ghxj-08.jpeg)
+<img src="图片/ghxj-08.jpeg" height="520">

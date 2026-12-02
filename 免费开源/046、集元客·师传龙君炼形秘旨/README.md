@@ -47,7 +47,7 @@
 
 
 
-![](图片/mf-069-02.jpeg)
+<img src="图片/mf-069-02.jpeg" height="520">
 
 
 

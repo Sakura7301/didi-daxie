@@ -79,19 +79,19 @@
 
 
 
-![](图片/qr-002-01.png)
+<img src="图片/qr-002-01.png" width="640">
 
 
 
 
 
-![](图片/qr-002-02.png)
+<img src="图片/qr-002-02.png" width="640">
 
 
 
 
 
-![](图片/qr-002-03.png)
+<img src="图片/qr-002-03.png" width="640">
 
 
 

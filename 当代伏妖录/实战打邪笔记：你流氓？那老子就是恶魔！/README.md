@@ -8,7 +8,7 @@
 
 
 
-![](图片/fy-038-01.jpeg)
+<img src="图片/fy-038-01.jpeg" height="520">
 
 
 
@@ -66,7 +66,7 @@
 
 
 
-![](图片/fy-038-02.jpeg)
+<img src="图片/fy-038-02.jpeg" width="640">
 
 
 

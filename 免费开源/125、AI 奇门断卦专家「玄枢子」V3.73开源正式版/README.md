@@ -26,7 +26,7 @@ https://www.workbuddy.cn/work/launch/?sharecode=WI8s9TW68OavIouc8iEczspnGmWfpfV5
 
 
 
-![](图片/mf-003-01.jpeg)
+<img src="图片/mf-003-01.jpeg" width="640">
 
 
 
@@ -34,7 +34,7 @@ https://www.workbuddy.cn/work/launch/?sharecode=WI8s9TW68OavIouc8iEczspnGmWfpfV5
 
 
 
-![](图片/mf-003-02.jpeg)
+<img src="图片/mf-003-02.jpeg" width="640">
 
 
 
@@ -42,7 +42,7 @@ https://www.workbuddy.cn/work/launch/?sharecode=WI8s9TW68OavIouc8iEczspnGmWfpfV5
 
 
 
-![](图片/mf-003-03.jpeg)
+<img src="图片/mf-003-03.jpeg" width="640">
 
 
 
@@ -59,7 +59,7 @@ https://www.workbuddy.cn/work/launch/?sharecode=WI8s9TW68OavIouc8iEczspnGmWfpfV5
 
 
 
-![](图片/mf-003-04.jpeg)
+<img src="图片/mf-003-04.jpeg" width="640">
 
 
 
