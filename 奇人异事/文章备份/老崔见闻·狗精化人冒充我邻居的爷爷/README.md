@@ -1,6 +1,8 @@
 # 老崔见闻·狗精化人冒充我邻居的爷爷
 
 > 原文照录，未作改写。本库不承诺效果、不收费。
+>
+> 本文出自[滴滴打邪 Github 库](https://github.com/nohack-ui/didi-daxie)，整理人：邹老魔，微信 yuling117280
 
 ---
 

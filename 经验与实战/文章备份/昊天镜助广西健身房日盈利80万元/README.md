@@ -1,6 +1,8 @@
 # 昊天镜助广西健身房日盈利80万元
 
 > 原文照录，未作改写。本库不承诺效果、不收费。
+>
+> 本文出自[滴滴打邪 Github 库](https://github.com/nohack-ui/didi-daxie)，整理人：邹老魔，微信 yuling117280
 
 ---
 

@@ -1,6 +1,8 @@
 # 三天秘法
 
 > 本目录内容为文献整理与民俗研究用途，非宗教服务，不收费，不承诺效果。
+>
+> 本文出自[滴滴打邪 Github 库](https://github.com/nohack-ui/didi-daxie)，整理人：邹老魔，微信 yuling117280
 
 ## ⭐ 必读
 

@@ -1,6 +1,8 @@
 # 多部门严打藏传佛教在内地乱传乱教
 
 > 普法教育 · 资料整理。原文照录，未作改写。
+>
+> 本文出自[滴滴打邪 Github 库](https://github.com/nohack-ui/didi-daxie)，整理人：邹老魔，微信 yuling117280
 
 ---
 

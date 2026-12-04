@@ -1,6 +1,8 @@
 # 第十三章·老王的身后事
 
 > 本文按原书《灵文天书传奇》版权声明发布，不适用本库默认的 CC BY-SA 授权。
+>
+> 本文出自[滴滴打邪 Github 库](https://github.com/nohack-ui/didi-daxie)，整理人：邹老魔，微信 yuling117280
 
 ---
 

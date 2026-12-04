@@ -1,6 +1,8 @@
 # 太乙救苦护身妙经（经文本）
 
 > 经文整理：张景成道友。本文据PDF转录为文字，方便检索与引用；以原 PDF 为准。
+>
+> 本文出自[滴滴打邪 Github 库](https://github.com/nohack-ui/didi-daxie)，整理人：邹老魔，微信 yuling117280
 
 ---
 

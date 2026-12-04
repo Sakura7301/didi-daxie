@@ -1,6 +1,8 @@
 # 企业级实战旺财——苏州城隍调拨财运
 
 > 原文照录，未作改写。本库不承诺效果、不收费。
+>
+> 本文出自[滴滴打邪 Github 库](https://github.com/nohack-ui/didi-daxie)，整理人：邹老魔，微信 yuling117280
 
 ---
 
